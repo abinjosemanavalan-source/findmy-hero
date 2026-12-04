@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Green Goblin">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(34,197,94,0.4)"/>
+      <stop offset="45%" stop-color="rgba(7,43,21,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(34,197,94,0.25)"/>
+      <stop offset="70%" stop-color="rgba(7,43,21,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(7,43,21,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(34,197,94,0.75)"/>
+      <stop offset="100%" stop-color="rgba(34,197,94,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <circle cx="427.00800000000004" cy="524.808" r="248.916" fill="none" stroke="rgba(234,179,8,0.28)" stroke-width="2" filter="url(#soft)"/>
+  <circle cx="122.24000000000001" cy="696.24" r="206.058" fill="none" stroke="rgba(34,197,94,0.28)" stroke-width="3" filter="url(#soft)"/>
+  <circle cx="1097.472" cy="147.672" r="154.632" fill="none" stroke="rgba(234,179,8,0.28)" stroke-width="4" filter="url(#soft)"/>
+  <circle cx="792.704" cy="319.104" r="291.774" fill="none" stroke="rgba(34,197,94,0.28)" stroke-width="5" filter="url(#soft)"/>
+  <circle cx="487.936" cy="559.0799999999999" r="240.348" fill="none" stroke="rgba(234,179,8,0.28)" stroke-width="6" filter="url(#soft)"/>
+  <circle cx="183.168" cy="10.512" r="197.49" fill="none" stroke="rgba(34,197,94,0.28)" stroke-width="7" filter="url(#soft)"/>
+  <circle cx="167.68" cy="628.632" r="3.5712" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1142.912" cy="80.064" r="2.8569" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="777.2159999999999" cy="285.768" r="2.1426" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="472.448" cy="457.2" r="4.4283" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="228.608" cy="662.904" r="3.714" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1203.84" cy="114.336" r="2.9997" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="838.144" cy="320.04" r="2.2854" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="533.376" cy="491.472" r="1.5711" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="45.824" cy="560.0880000000001" r="3.2855999999999996" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1021.0559999999999" cy="11.52" r="2.5713" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1143.1680000000001" cy="292.03200000000004" r="1.9611" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="167.936" cy="120.60000000000001" r="2.6754" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="533.632" cy="669.168" r="3.3897" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="838.4000000000001" cy="497.736" r="4.104" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1204.096" cy="326.304" r="2.1039" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="228.86399999999998" cy="154.872" r="2.8182" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="594.5600000000001" cy="703.4399999999999" r="3.5324999999999998" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="899.328" cy="532.008" r="4.2468" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1265.024" cy="223.488" r="1.6755" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="289.792" cy="52.056000000000004" r="2.3898" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="816.1279999999999" cy="475.992" r="2.8038" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="511.36" cy="647.424" r="2.0895" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="206.59199999999998" cy="133.12800000000001" r="4.2324" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1181.824" cy="304.56" r="3.5181" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="877.056" cy="510.264" r="2.661" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="572.288" cy="681.696" r="1.9466999999999999" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="267.52" cy="167.4" r="4.0896" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1242.752" cy="338.832" r="3.3753" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="694.2719999999999" cy="544.536" r="2.5182" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="389.504" cy="715.968" r="1.8039" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1175.68" cy="547.92" r="4.0737000000000005" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="200.44799999999998" cy="376.488" r="1.788" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="505.216" cy="170.784" r="2.6451000000000002" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="809.984" cy="719.352" r="3.3594" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1236.608" cy="513.648" r="4.2165" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="261.376" cy="342.216" r="1.9308" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="566.144" cy="136.512" r="2.7879" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="870.912" cy="685.08" r="3.5022" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1053.824" cy="479.376" r="4.359299999999999" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="78.592" cy="307.944" r="2.0736" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="331.52" cy="537.192" r="1.9163999999999999" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="26.752" cy="708.624" r="4.2021" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="941.0559999999999" cy="160.056" r="3.4878" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="636.288" cy="331.488" r="2.7735" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="392.448" cy="502.92" r="1.7736" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="87.68" cy="674.352" r="4.0593" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1001.984" cy="125.78399999999999" r="3.3449999999999998" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="697.2159999999999" cy="297.216" r="2.6307" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="209.664" cy="605.736" r="2.202" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="1184.896" cy="57.168" r="4.4877" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="691.0720000000001" cy="678.24" r="2.7591" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="995.84" cy="506.808" r="3.4734000000000003" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="81.536" cy="335.376" r="4.1876999999999995" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="386.30400000000003" cy="163.94400000000002" r="1.9020000000000001" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="630.144" cy="643.968" r="2.6163" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="934.912" cy="472.536" r="3.3306" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="20.608" cy="301.104" r="4.0449" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="325.376" cy="129.672" r="1.7591999999999999" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="569.216" cy="26.784" r="3.0447" fill="rgba(234,179,8,0.4)"/>
+  <circle cx="873.9839999999999" cy="575.352" r="3.759" fill="rgba(234,179,8,0.4)"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

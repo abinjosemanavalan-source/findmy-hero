@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Magneto">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(168,85,247,0.4)"/>
+      <stop offset="45%" stop-color="rgba(37,19,54,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(168,85,247,0.25)"/>
+      <stop offset="70%" stop-color="rgba(37,19,54,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(37,19,54,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(168,85,247,0.75)"/>
+      <stop offset="100%" stop-color="rgba(168,85,247,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <circle cx="947.2" cy="216" r="120" fill="rgba(199,203,213,0.35)" filter="url(#soft)"/>
+  <path d="M-60 396.00000000000006 Q 640 306.00000000000006 1340 396.00000000000006" fill="none" stroke="rgba(37,19,54,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 216.00000000000006 1340 396.00000000000006" fill="none" stroke="rgba(168,85,247,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 126.00000000000006 1340 396.00000000000006" fill="none" stroke="rgba(37,19,54,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 36.00000000000006 1340 396.00000000000006" fill="none" stroke="rgba(168,85,247,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 -53.99999999999994 1340 396.00000000000006" fill="none" stroke="rgba(37,19,54,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 -143.99999999999994 1340 396.00000000000006" fill="none" stroke="rgba(168,85,247,0.3)" stroke-width="2"/>
+  <path d="M-60 396.00000000000006 Q 640 -233.99999999999994 1340 396.00000000000006" fill="none" stroke="rgba(37,19,54,0.3)" stroke-width="2"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

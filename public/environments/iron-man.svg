@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Iron Man">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.4)"/>
+      <stop offset="45%" stop-color="rgba(54,35,2,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.25)"/>
+      <stop offset="70%" stop-color="rgba(54,35,2,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(54,35,2,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.75)"/>
+      <stop offset="100%" stop-color="rgba(245,158,11,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <line x1="0" y1="0" x2="0" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="64" y1="0" x2="64" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="128" y1="0" x2="128" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="192" y1="0" x2="192" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="256" y1="0" x2="256" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="320" y1="0" x2="320" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="384" y1="0" x2="384" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="448" y1="0" x2="448" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="512" y1="0" x2="512" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="576" y1="0" x2="576" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="640" y1="0" x2="640" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="704" y1="0" x2="704" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="768" y1="0" x2="768" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="832" y1="0" x2="832" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="896" y1="0" x2="896" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="960" y1="0" x2="960" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="1024" y1="0" x2="1024" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="1088" y1="0" x2="1088" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="1152" y1="0" x2="1152" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="1216" y1="0" x2="1216" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="1280" y1="0" x2="1280" y2="720" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="0" x2="1280" y2="0" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="128" x2="1280" y2="128" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="192" x2="1280" y2="192" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="256" x2="1280" y2="256" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="320" x2="1280" y2="320" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="384" x2="1280" y2="384" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="448" x2="1280" y2="448" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="512" x2="1280" y2="512" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="576" x2="1280" y2="576" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="640" x2="1280" y2="640" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <line x1="0" y1="704" x2="1280" y2="704" stroke="rgba(245,158,11,0.12)" stroke-width="1"/>
+  <rect x="251" y="251" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="256" y1="256" x2="128" y2="320" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="-5" y="443" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="0" y1="448" x2="-128" y2="512" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="891" y="635" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="896" y1="640" x2="1024" y2="704" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="571" y="123" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="576" y1="128" x2="704" y2="192" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="315" y="315" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="320" y1="320" x2="192" y2="384" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="59" y="443" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="64" y1="448" x2="-64" y2="512" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="955" y="-5" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="960" y1="0" x2="1088" y2="64" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="635" y="123" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="640" y1="128" x2="768" y2="192" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="379" y="315" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="384" y1="320" x2="256" y2="384" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="123" y="507" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="128" y1="512" x2="256" y2="576" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="507" y="123" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="512" y1="128" x2="384" y2="192" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="763" y="-5" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="768" y1="0" x2="896" y2="64" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="1147" y="507" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="1152" y1="512" x2="1280" y2="576" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="187" y="315" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="192" y1="320" x2="64" y2="384" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="571" y="187" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="576" y1="192" x2="448" y2="256" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="827" y="-5" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="832" y1="0" x2="960" y2="64" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="1211" y="571" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="1216" y1="576" x2="1344" y2="640" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="251" y="379" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="256" y1="384" x2="128" y2="448" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="379" y="187" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="384" y1="192" x2="256" y2="256" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="699" y="59" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="704" y1="64" x2="832" y2="128" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="-5" y="379" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="0" y1="384" x2="-128" y2="448" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="1019" y="571" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="1024" y1="576" x2="896" y2="640" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="699" y="59" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="704" y1="64" x2="832" y2="128" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect x="379" y="251" width="10" height="10" fill="rgba(245,158,11,0.7)"/>
+  <line x1="384" y1="256" x2="512" y2="320" stroke="rgba(245,158,11,0.4)" stroke-width="2"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

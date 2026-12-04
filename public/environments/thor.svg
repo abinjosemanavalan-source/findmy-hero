@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Thor">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.4)"/>
+      <stop offset="45%" stop-color="rgba(12,42,55,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.25)"/>
+      <stop offset="70%" stop-color="rgba(12,42,55,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(12,42,55,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.75)"/>
+      <stop offset="100%" stop-color="rgba(56,189,248,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <circle cx="1120.768" cy="376.23960000000005" r="230.59" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="816" cy="74.52720000000001" r="190.113" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="511.23199999999997" cy="168.81480000000002" r="141.544" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="206.464" cy="263.10240000000005" r="101.06700000000001" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="1059.84" cy="357.39" r="238.68200000000002" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="755.072" cy="55.677600000000005" r="198.20499999999998" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="450.304" cy="149.9652" r="149.636" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="145.536" cy="244.2528" r="109.15899999999999" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <circle cx="998.912" cy="338.54040000000003" r="214.406" fill="rgba(12,42,55,0.35)" filter="url(#soft)"/>
+  <path d="M587.364 90 L502.008 144 L568.316 198 L521.0559999999999 252 L585.46 306 L503.912 360" fill="none" stroke="rgba(56,189,248,0.8)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M785.656 90 L741.82 144 L804.704 198 L722.772 252 L787.56 306 L739.916 360" fill="none" stroke="rgba(56,189,248,0.8)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M1049.324 90 L961.936 144 L1028.372 198 L982.888 252 L1047.42 306 L963.84 360" fill="none" stroke="rgba(56,189,248,0.8)" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

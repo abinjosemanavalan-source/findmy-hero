@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Shang-Chi">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.4)"/>
+      <stop offset="45%" stop-color="rgba(54,35,2,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.25)"/>
+      <stop offset="70%" stop-color="rgba(54,35,2,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(54,35,2,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(245,158,11,0.75)"/>
+      <stop offset="100%" stop-color="rgba(245,158,11,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <circle cx="640" cy="360" r="100" fill="none" stroke="rgba(54,35,2,0.4)" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="640" cy="360" r="185" fill="none" stroke="rgba(245,158,11,0.35000000000000003)" stroke-width="2.7" stroke-dasharray="18 12"/>
+  <circle cx="640" cy="360" r="270" fill="none" stroke="rgba(54,35,2,0.30000000000000004)" stroke-width="2.4" stroke-dasharray="none"/>
+  <circle cx="640" cy="360" r="355" fill="none" stroke="rgba(245,158,11,0.25)" stroke-width="2.1" stroke-dasharray="18 12"/>
+  <circle cx="640" cy="360" r="440" fill="none" stroke="rgba(54,35,2,0.2)" stroke-width="1.8" stroke-dasharray="none"/>
+  <line x1="800" y1="360" x2="1060" y2="360" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="778.5640646055102" y1="440" x2="1003.7306695894642" y2="570" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="720" y1="498.56406460551017" x2="850" y2="723.7306695894642" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="640" y1="520" x2="640" y2="780" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="560" y1="498.5640646055102" x2="430.0000000000001" y2="723.7306695894642" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="501.4359353944898" y1="440" x2="276.26933041053576" y2="570" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="480" y1="360" x2="220" y2="360.00000000000006" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="501.4359353944898" y1="280.00000000000006" x2="276.2693304105357" y2="150.0000000000001" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="559.9999999999999" y1="221.43593539448983" x2="429.9999999999998" y2="-3.730669589464185" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="640" y1="200" x2="639.9999999999999" y2="-60" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="720" y1="221.43593539448983" x2="850" y2="-3.730669589464185" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <line x1="778.5640646055101" y1="279.99999999999994" x2="1003.7306695894641" y2="149.9999999999998" stroke="rgba(245,158,11,0.18)" stroke-width="1.5"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

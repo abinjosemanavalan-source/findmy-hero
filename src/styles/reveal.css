@@ -1,0 +1,227 @@
+/* Cinematic Analysis & Character Reveal */
+.reveal-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--nav-height) + 1.5rem) 1.5rem 3rem;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(57, 139, 255, 0.14) 0%,
+    rgba(134, 87, 245, 0.08) 38%,
+    var(--color-obsidian) 76%
+  );
+}
+
+.reveal-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.reveal-particle {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(199, 203, 213, 0.55);
+  box-shadow: 0 0 8px rgba(57, 139, 255, 0.6);
+  animation: particleFloat 5s linear infinite;
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(20px) scale(0.7);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-65px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.analysis-stage {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+  max-width: 520px;
+}
+
+.scanner-core {
+  position: relative;
+  width: clamp(210px, 46vw, 270px);
+  height: clamp(210px, 46vw, 270px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scanner-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(199, 203, 213, 0.16);
+}
+
+.scanner-ring-outer {
+  border-top-color: var(--color-electric-blue);
+  border-right-color: rgba(134, 87, 245, 0.65);
+  animation: spinRing 2.6s linear infinite;
+}
+
+.scanner-ring-inner {
+  inset: 18px;
+  border-bottom-color: var(--color-cosmic-violet);
+  border-left-color: rgba(57, 139, 255, 0.5);
+  animation: spinRingReverse 3.4s linear infinite;
+}
+
+@keyframes spinRing {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinRingReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.scanner-silhouette {
+  width: 68%;
+  height: 68%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 40%,
+    rgba(57, 139, 255, 0.22),
+    rgba(17, 19, 27, 0.94) 72%
+  );
+  border: 1px solid rgba(199, 203, 213, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  box-shadow: 0 0 42px rgba(57, 139, 255, 0.2);
+}
+
+.scanner-percentage {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-white);
+}
+
+.scanner-sub {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+}
+
+.analysis-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.8vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.analysis-status {
+  font-size: 0.88rem;
+  color: var(--color-silver);
+  letter-spacing: 0.06em;
+}
+
+/* Character Reveal */
+.reveal-card-stage {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.35rem;
+  max-width: 560px;
+}
+
+.reveal-kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-electric-blue);
+}
+
+.reveal-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.reveal-title-sub {
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-silver);
+}
+
+.reveal-portrait-frame {
+  width: clamp(200px, 46vw, 250px);
+  height: clamp(240px, 55vw, 300px);
+  border-radius: 20px;
+  padding: 2px;
+  background: linear-gradient(
+    145deg,
+    rgba(245, 245, 247, 0.35),
+    rgba(57, 139, 255, 0.45),
+    rgba(134, 87, 245, 0.4)
+  );
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.7);
+}
+
+.reveal-portrait-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--color-dark-metallic);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reveal-match-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(57, 139, 255, 0.45);
+  background: rgba(17, 19, 27, 0.85);
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+

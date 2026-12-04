@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Abstract environment background for Wanda Maximoff">
+  <defs>
+    <radialGradient id="base" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="rgba(225,29,72,0.4)"/>
+      <stop offset="45%" stop-color="rgba(50,6,16,0.85)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="citysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(225,29,72,0.25)"/>
+      <stop offset="70%" stop-color="rgba(50,6,16,0.9)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10"/>
+      <stop offset="62%" stop-color="rgba(50,6,16,0.8)"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(225,29,72,0.75)"/>
+      <stop offset="100%" stop-color="rgba(225,29,72,0)"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#base)"/>
+  <ellipse cx="541.568" cy="706.4639999999999" rx="292.378" ry="191.224" fill="rgba(50,6,16,0.28)" filter="url(#soft)"/>
+  <ellipse cx="846.336" cy="535.032" rx="344.76" ry="165.033" fill="rgba(225,29,72,0.28)" filter="url(#soft)"/>
+  <ellipse cx="1212.032" cy="363.6" rx="407.61400000000003" ry="138.84199999999998" fill="rgba(50,6,16,0.28)" filter="url(#soft)"/>
+  <ellipse cx="236.8" cy="192.168" rx="239.99599999999998" ry="112.651" fill="rgba(225,29,72,0.28)" filter="url(#soft)"/>
+  <ellipse cx="480.64" cy="672.192" rx="281.906" ry="196.46" fill="rgba(50,6,16,0.28)" filter="url(#soft)"/>
+  <ellipse cx="785.408" cy="500.76" rx="334.288" ry="170.269" fill="rgba(225,29,72,0.28)" filter="url(#soft)"/>
+  <ellipse cx="1151.104" cy="329.328" rx="397.142" ry="144.078" fill="rgba(50,6,16,0.28)" filter="url(#soft)"/>
+  <path d="M451.006 279.01200000000006 L499.84119999999996 376.68240000000003 L560.8851999999999 401.1 L499.84119999999996 425.5176 L451.006 523.188 L402.1708 425.5176 L341.1268 401.1 L402.1708 376.68240000000003 Z" fill="none" stroke="rgba(225,29,72,0.5)" stroke-width="2"/>
+  <path d="M636.7239999999999 224.24899999999997 L678.8924 308.58579999999995 L731.6029 329.66999999999996 L678.8924 350.75419999999997 L636.7239999999999 435.09099999999995 L594.5555999999999 350.75419999999997 L541.8450999999999 329.66999999999996 L594.5555999999999 308.58579999999995 Z" fill="none" stroke="rgba(225,29,72,0.5)" stroke-width="2"/>
+  <path d="M822.442 85.20599999999999 L885.9436000000001 212.20919999999998 L965.3206 243.95999999999998 L885.9436000000001 275.71079999999995 L822.442 402.71399999999994 L758.9404 275.71079999999995 L679.5634 243.95999999999998 L758.9404 212.20919999999998 Z" fill="none" stroke="rgba(225,29,72,0.5)" stroke-width="2"/>
+  <rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

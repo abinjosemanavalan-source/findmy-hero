@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Black Panther placeholder artwork">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="rgba(134,87,245,0.5)"/>
+      <stop offset="42%" stop-color="#150e27" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F5F7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="45%">
+      <stop offset="0%" stop-color="rgba(134,87,245,0.55)"/>
+      <stop offset="100%" stop-color="rgba(134,87,245,0)"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <g><rect x="24" y="26" width="16.83584" height="16.83584" transform="rotate(45 32.41792 34.41792)" fill="rgba(134,87,245,0.07792)" /><rect x="112" y="26" width="13.83578" height="13.83578" transform="rotate(45 118.91789 32.91789)" fill="rgba(134,87,245,0.066015)" /><rect x="200" y="26" width="10.835719999999998" height="10.835719999999998" transform="rotate(45 205.41786 31.417859999999997)" fill="rgba(134,87,245,0.054110000000000005)" /><rect x="376" y="26" width="17.4356" height="17.4356" transform="rotate(45 384.7178 34.7178)" fill="rgba(134,87,245,0.08030000000000001)" /><rect x="68" y="86" width="14.939539999999997" height="14.939539999999997" transform="rotate(45 75.46977 93.46977)" fill="rgba(134,87,245,0.070395)" /><rect x="332" y="86" width="11.93948" height="11.93948" transform="rotate(45 337.96974 91.96974)" fill="rgba(134,87,245,0.05849)" /><rect x="420" y="86" width="14.339779999999998" height="14.339779999999998" transform="rotate(45 427.16989 93.16989)" fill="rgba(134,87,245,0.068015)" /><rect x="200" y="146" width="15.02648" height="15.02648" transform="rotate(45 207.51324 153.51324)" fill="rgba(134,87,245,0.07074)" /><rect x="288" y="146" width="12.026419999999998" height="12.026419999999998" transform="rotate(45 294.01321 152.01321)" fill="rgba(134,87,245,0.058835000000000005)" /><rect x="68" y="206" width="17.421739999999996" height="17.421739999999996" transform="rotate(45 76.71087 214.71087)" fill="rgba(134,87,245,0.08024500000000001)" /><rect x="244" y="206" width="10.82186" height="10.82186" transform="rotate(45 249.41093 211.41093)" fill="rgba(134,87,245,0.054055000000000006)" /><rect x="332" y="206" width="13.821919999999999" height="13.821919999999999" transform="rotate(45 338.91096 212.91096)" fill="rgba(134,87,245,0.06596)" /><rect x="24" y="266" width="17.233999999999998" height="17.233999999999998" transform="rotate(45 32.617 274.617)" fill="rgba(134,87,245,0.0795)" /><rect x="112" y="266" width="14.233939999999999" height="14.233939999999999" transform="rotate(45 119.11697 273.11697)" fill="rgba(134,87,245,0.067595)" /><rect x="200" y="266" width="11.23388" height="11.23388" transform="rotate(45 205.61694 271.61694)" fill="rgba(134,87,245,0.05569)" /><rect x="376" y="266" width="16.63424" height="16.63424" transform="rotate(45 384.31712 274.31712)" fill="rgba(134,87,245,0.07712000000000001)" /><rect x="156" y="326" width="11.44304" height="11.44304" transform="rotate(45 161.72152 331.72152)" fill="rgba(134,87,245,0.05652)" /><rect x="244" y="326" width="15.042860000000001" height="15.042860000000001" transform="rotate(45 251.52143 333.52143)" fill="rgba(134,87,245,0.070805)" /><rect x="24" y="386" width="10.997" height="10.997" transform="rotate(45 29.4985 391.4985)" fill="rgba(134,87,245,0.05475000000000001)" /><rect x="200" y="386" width="16.99712" height="16.99712" transform="rotate(45 208.49856 394.49856)" fill="rgba(134,87,245,0.07856)" /><rect x="288" y="386" width="13.99706" height="13.99706" transform="rotate(45 294.99853 392.99853)" fill="rgba(134,87,245,0.066655)" /><rect x="376" y="386" width="11.59676" height="11.59676" transform="rotate(45 381.79838 391.79838)" fill="rgba(134,87,245,0.05713)" /><rect x="68" y="446" width="12.255739999999998" height="12.255739999999998" transform="rotate(45 74.12787 452.12787)" fill="rgba(134,87,245,0.059745000000000006)" /><rect x="156" y="446" width="15.255799999999999" height="15.255799999999999" transform="rotate(45 163.6279 453.6279)" fill="rgba(134,87,245,0.07165)" /><rect x="420" y="446" width="11.655979999999998" height="11.655979999999998" transform="rotate(45 425.82799 451.82799)" fill="rgba(134,87,245,0.057365)" /><rect x="24" y="506" width="11.402719999999999" height="11.402719999999999" transform="rotate(45 29.70136 511.70136)" fill="rgba(134,87,245,0.05636000000000001)" /><rect x="288" y="506" width="15.00254" height="15.00254" transform="rotate(45 295.50127 513.50127)" fill="rgba(134,87,245,0.070645)" /><rect x="376" y="506" width="12.002479999999998" height="12.002479999999998" transform="rotate(45 382.00124 512.00124)" fill="rgba(134,87,245,0.05874)" /></g>
+  <circle cx="200" cy="205" r="150" fill="url(#glow)"/>
+  <g><polygon points="102.16338731290375,154.25359251177002 149.17858731290374,154.25359251177002 -16.121473186019585,18.9298392098234 -128.95795318601958,18.9298392098234" fill="rgba(134,87,245,0.061988)" /><polygon points="131.69950460532135,130.18763809631082 168.23830460532133,130.18763809631082 60.399210219511566,-69.31199364686034 -27.293909780488413,-69.31199364686034" fill="rgba(134,87,245,0.10770199999999999)" /><polygon points="157.99233635022787,120.15555633369176 181.9603363502279,120.15555633369176 118.67483328416887,-106.09629344313021 61.15163328416887,-106.09629344313021" fill="rgba(134,87,245,0.09056)" /><polygon points="197.05063042248344,115.08010722844894 210.54223042248344,115.08010722844894 230.11016488243925,-124.70627349568724 197.73032488243925,-124.70627349568724" fill="rgba(134,87,245,0.07627400000000001)" /><polygon points="213.05780324362547,123.23636457912593 262.1674032436255,123.23636457912593 396.84439855996004,-94.79999654320494 278.9813585599601,-94.79999654320494" fill="rgba(134,87,245,0.064844)" /><polygon points="246.08375394624238,143.1712550369473 284.71695394624237,143.1712550369473 486.16113780288885,-21.70539819785992 393.4414578028888,-21.70539819785992" fill="rgba(134,87,245,0.050558000000000006)" /><polygon points="265.6034104060978,161.2210319184975 291.6658104060978,161.2210319184975 519.6017848223586,44.47711703449082 457.0520248223586,44.47711703449082" fill="rgba(134,87,245,0.093416)" /></g>
+
+  <!-- concentric orbit rings -->
+  <circle cx="200" cy="205" r="128" fill="none" stroke="#8657F5" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="200" cy="205" r="160" fill="none" stroke="rgba(199,203,213,0.16)" stroke-width="1" stroke-dasharray="5 9"/>
+  <path d="M72 205 A128 128 0 0 1 200 77" fill="none" stroke="#8657F5" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- neutral silhouette -->
+  <path d="M200 118 C233 118 258 146 258 182 C258 208 246 229 229 240 L272 268 C300 288 315 322 318 395 L324 470 L76 470 L82 395 C85 322 100 288 128 268 L171 240 C154 229 142 208 142 182 C142 146 167 118 200 118 Z" fill="url(#sil)" stroke="#8657F5" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- footer panel with name + number -->
+  <rect x="0" y="452" width="400" height="148" fill="url(#panel)"/>
+  <line x1="56" y1="452" x2="344" y2="452" stroke="#8657F5" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="200" y="502" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="30" font-weight="700" letter-spacing="1.5" fill="#F5F5F7">BLACK PANTHER</text>
+  <text x="200" y="532" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="15" letter-spacing="6" fill="#8657F5">NO. 09 / 30</text>
+  <text x="200" y="572" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" letter-spacing="4" fill="rgba(245,245,247,0.45)" stroke="none">PLACEHOLDER — DEV ONLY</text>
+</svg>

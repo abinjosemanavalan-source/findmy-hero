@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Falcon placeholder artwork">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="rgba(57,139,255,0.5)"/>
+      <stop offset="42%" stop-color="#091629" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0A0B10"/>
+    </radialGradient>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F5F7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="45%">
+      <stop offset="0%" stop-color="rgba(57,139,255,0.55)"/>
+      <stop offset="100%" stop-color="rgba(57,139,255,0)"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0B10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0B10" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <g><rect x="24" y="26" width="14.972299999999999" height="14.972299999999999" transform="rotate(45 31.48615 33.48615)" fill="rgba(57,139,255,0.070525)" /><rect x="288" y="26" width="11.37248" height="11.37248" transform="rotate(45 293.68624 31.686239999999998)" fill="rgba(57,139,255,0.056240000000000005)" /><rect x="376" y="26" width="15.57206" height="15.57206" transform="rotate(45 383.78603 33.78603)" fill="rgba(57,139,255,0.072905)" /><rect x="156" y="86" width="16.842139999999997" height="16.842139999999997" transform="rotate(45 164.42107 94.42107)" fill="rgba(57,139,255,0.077945)" /><rect x="244" y="86" width="13.24232" height="13.24232" transform="rotate(45 250.62116 92.62116)" fill="rgba(57,139,255,0.06366000000000001)" /><rect x="332" y="86" width="10.24226" height="10.24226" transform="rotate(45 337.12113 91.12113)" fill="rgba(57,139,255,0.051755)" /><rect x="24" y="146" width="13.65938" height="13.65938" transform="rotate(45 30.82969 152.82969)" fill="rgba(57,139,255,0.06531500000000001)" /><rect x="112" y="146" width="16.65944" height="16.65944" transform="rotate(45 120.32972 154.32972)" fill="rgba(57,139,255,0.07722000000000001)" /><rect x="288" y="146" width="10.65932" height="10.65932" transform="rotate(45 293.32966 151.32966)" fill="rgba(57,139,255,0.05341)" /><rect x="376" y="146" width="13.05962" height="13.05962" transform="rotate(45 382.52981 152.52981)" fill="rgba(57,139,255,0.062935)" /><rect x="68" y="206" width="15.555679999999999" height="15.555679999999999" transform="rotate(45 75.77784 213.77784)" fill="rgba(57,139,255,0.07284)" /><rect x="156" y="206" width="12.555619999999998" height="12.555619999999998" transform="rotate(45 162.27781 212.27781)" fill="rgba(57,139,255,0.060935)" /><rect x="420" y="206" width="16.15544" height="16.15544" transform="rotate(45 428.07772 214.07772)" fill="rgba(57,139,255,0.07522000000000001)" /><rect x="200" y="266" width="12.17762" height="12.17762" transform="rotate(45 206.08881 272.08881)" fill="rgba(57,139,255,0.059435)" /><rect x="288" y="266" width="15.17768" height="15.17768" transform="rotate(45 295.58884 273.58884)" fill="rgba(57,139,255,0.07134)" /><rect x="156" y="326" width="17.2403" height="17.2403" transform="rotate(45 164.62015 334.62015)" fill="rgba(57,139,255,0.07952500000000001)" /><rect x="244" y="326" width="13.640479999999998" height="13.640479999999998" transform="rotate(45 250.82024 332.82024)" fill="rgba(57,139,255,0.06524)" /><rect x="332" y="326" width="10.640419999999999" height="10.640419999999999" transform="rotate(45 337.32021 331.32021)" fill="rgba(57,139,255,0.053335)" /><rect x="24" y="386" width="12.888259999999999" height="12.888259999999999" transform="rotate(45 30.44413 392.44413)" fill="rgba(57,139,255,0.062255000000000005)" /><rect x="112" y="386" width="15.88832" height="15.88832" transform="rotate(45 119.94416 393.94416)" fill="rgba(57,139,255,0.07416)" /><rect x="288" y="386" width="9.8882" height="9.8882" transform="rotate(45 292.9441 390.9441)" fill="rgba(57,139,255,0.050350000000000006)" /><rect x="376" y="386" width="13.488019999999999" height="13.488019999999999" transform="rotate(45 382.74401 392.74401)" fill="rgba(57,139,255,0.064635)" /><rect x="244" y="446" width="16.324279999999998" height="16.324279999999998" transform="rotate(45 252.16214 454.16214)" fill="rgba(57,139,255,0.07589000000000001)" /><rect x="332" y="446" width="13.32422" height="13.32422" transform="rotate(45 338.66211 452.66211)" fill="rgba(57,139,255,0.063985)" /><rect x="24" y="506" width="12.9059" height="12.9059" transform="rotate(45 30.45295 512.45295)" fill="rgba(57,139,255,0.062325000000000005)" /><rect x="112" y="506" width="15.905959999999999" height="15.905959999999999" transform="rotate(45 119.95298 513.95298)" fill="rgba(57,139,255,0.07423)" /><rect x="376" y="506" width="13.505659999999997" height="13.505659999999997" transform="rotate(45 382.75283 512.75283)" fill="rgba(57,139,255,0.064705)" /></g>
+  <circle cx="200" cy="205" r="150" fill="url(#glow)"/>
+  <g><polygon points="101.27640163520508,154.9375716665826 149.1408016352051,154.9375716665826 -16.79784733758133,21.437762777469544 -131.67240733758132,21.437762777469544" fill="rgba(57,139,255,0.101162)" /><polygon points="137.28648286155382,134.18360261532047 151.62728286155382,134.18360261532047 13.550863825697355,-54.660123743824954 -20.86705617430264,-54.660123743824954" fill="rgba(57,139,255,0.055448000000000004)" /><polygon points="167.22783925616616,117.09733674333823 194.13943925616618,117.09733674333823 161.467263939276,-117.30976527442647 96.87942393927598,-117.30976527442647" fill="rgba(57,139,255,0.07259)" /><polygon points="190.24727832085668,115.44524835616494 227.63527832085666,115.44524835616494 277.6502871764744,-123.36742269406187 187.91908717647445,-123.36742269406187" fill="rgba(57,139,255,0.08687600000000001)" /><polygon points="212.8813744526808,122.41206832405462 258.6513744526808,122.41206832405462 386.06737299316285,-97.8224161451331 276.2193729931629,-97.8224161451331" fill="rgba(57,139,255,0.098306)" /><polygon points="253.52577951718,137.60564383749158 265.77217951718,137.60564383749158 433.4086048963267,-42.112639262530905 404.01724489632676,-42.112639262530905" fill="rgba(57,139,255,0.052592)" /><polygon points="270.5746582871887,170.16067101619586 295.39185828718865,170.16067101619586 534.052587053025,77.25579372605152 474.4913070530251,77.25579372605152" fill="rgba(57,139,255,0.069734)" /></g>
+
+  <!-- concentric orbit rings -->
+  <circle cx="200" cy="205" r="128" fill="none" stroke="#398BFF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="200" cy="205" r="160" fill="none" stroke="rgba(199,203,213,0.16)" stroke-width="1" stroke-dasharray="5 9"/>
+  <path d="M72 205 A128 128 0 0 1 200 77" fill="none" stroke="#398BFF" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- neutral silhouette -->
+  <path d="M200 118 C233 118 258 146 258 182 C258 208 246 229 229 240 L272 268 C300 288 315 322 318 395 L324 470 L76 470 L82 395 C85 322 100 288 128 268 L171 240 C154 229 142 208 142 182 C142 146 167 118 200 118 Z" fill="url(#sil)" stroke="#398BFF" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- footer panel with name + number -->
+  <rect x="0" y="452" width="400" height="148" fill="url(#panel)"/>
+  <line x1="56" y1="452" x2="344" y2="452" stroke="#398BFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="200" y="502" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="30" font-weight="700" letter-spacing="1.5" fill="#F5F5F7">FALCON</text>
+  <text x="200" y="532" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="15" letter-spacing="6" fill="#398BFF">NO. 27 / 30</text>
+  <text x="200" y="572" text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" letter-spacing="4" fill="rgba(245,245,247,0.45)" stroke="none">PLACEHOLDER — DEV ONLY</text>
+</svg>
